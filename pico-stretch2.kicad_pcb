@@ -15955,28 +15955,6 @@
 		(clearance 0.1)
 		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_rect
-			(start -0.95 -2.56)
-			(end 79.69 0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "001a9ad4-bef1-5018-8245-a26eddb20092")
-		)
-		(fp_rect
-			(start -0.95 16.82)
-			(end 79.69 20.34)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "f0637417-3ebb-543d-87d2-e2b1e7ee59e1")
-		)
 		(fp_text user "${REFERENCE}"
 			(at 0 2.5 0)
 			(unlocked yes)
