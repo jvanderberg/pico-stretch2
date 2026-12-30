@@ -20,15 +20,9 @@ Features:
 
 ## Flyby
 
-<p align="center">
-  <a href="images/pico-stretch2-flyby-music.mp4">
-    <img src="images/pico-stretch2-flyby-poster.jpg" alt="Pico Stretch 2 flyby video" width="100%">
-  </a>
-  <br>
-  <a href="images/pico-stretch2-flyby-music.mp4">▶ Watch the 40-second flyby</a>
-</p>
+https://github.com/user-attachments/assets/91d8bb8a-3db2-4d43-81bc-037f9dd31dcd
 
-Rendered in Blender from the KiCad board by `scripts/flyby/render.sh`. Music: "Digital Clouds" by Alejandro Magaña, from Mixkit.
+[Full-quality video](images/pico-stretch2-flyby-music.mp4). Rendered in Blender from the KiCad board by `scripts/flyby/render.sh`. Music: "Digital Clouds" by Alejandro Magaña, from Mixkit.
 
 ## Board views
 
