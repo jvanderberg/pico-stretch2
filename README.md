@@ -18,6 +18,8 @@ Features:
   <img src="images/pcb-3d-top.png" alt="Pico Stretch 2 — 3D render" width="100%">
 </p>
 
+## Features Video
+
 https://github.com/user-attachments/assets/91d8bb8a-3db2-4d43-81bc-037f9dd31dcd
 
 ## Board views
