@@ -9,3 +9,6 @@
 
 # KiCad automatic project backups
 *-backups/
+
+# Flyby render work directory (scripts/flyby/render.sh)
+flyby-build/

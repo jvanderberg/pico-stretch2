@@ -18,6 +18,18 @@ Features:
   <img src="images/pcb-3d-top.png" alt="Pico Stretch 2 — 3D render" width="100%">
 </p>
 
+## Flyby
+
+<p align="center">
+  <a href="images/pico-stretch2-flyby-music.mp4">
+    <img src="images/pico-stretch2-flyby-poster.jpg" alt="Pico Stretch 2 flyby video" width="100%">
+  </a>
+  <br>
+  <a href="images/pico-stretch2-flyby-music.mp4">▶ Watch the 40-second flyby</a>
+</p>
+
+Rendered in Blender from the KiCad board by `scripts/flyby/render.sh`. Music: "Digital Clouds" by Alejandro Magaña, from Mixkit.
+
 ## Board views
 
 **Top**
